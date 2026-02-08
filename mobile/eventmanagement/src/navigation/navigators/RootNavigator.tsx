@@ -7,7 +7,7 @@ import MainStackNavigator from "./MainStackNavigator";
 
 const RootNavigator = () => {
   const Stack = createNativeStackNavigator<RootStackParamList>();
-  const isAuthenticated = true;
+  const isAuthenticated = false;
   return (
     <Stack.Navigator screenOptions={{ headerShown: false }}>
       {isAuthenticated ? (
